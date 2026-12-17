@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: kit examples re-run after the queue rewrite.
 """Futoshiki Blitz solver.
 
 Each cell keeps a bitmask of possible values. Propagation to a
